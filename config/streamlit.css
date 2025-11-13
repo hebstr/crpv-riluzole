@@ -1,0 +1,105 @@
+.stAppHeader {
+    height: 0;
+} 
+
+div[data-testid="stDecoration"] {
+    visibility: hidden;
+}
+
+.stAppDeployButton {
+    visibility: hidden;
+}
+
+.stMainBlockContainer {
+    padding: 0rem 3rem 0rem 3rem;
+}
+
+.stHeading h1 {
+    padding-top: 0;
+    padding-bottom: 1rem;
+    text-align: center;
+    font-weight:bold;
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+.stSidebar {
+    width: 35rem !important;
+}
+
+div[data-testid="stSidebarHeader"] {
+    padding: 0.5rem 0.5rem 0 0.5rem;
+}
+
+div[data-testid="stSidebarUserContent"] {
+    padding-bottom: 0;
+}
+
+input[data-testid="stNumberInputField"] {
+    text-align:center;
+    font-weight:bold;
+    font-size: 1.2rem;
+    color: #ff4b4b;
+}
+
+div[data-testid="stMarkdownContainer"] hr {
+    margin: 0;
+}
+
+.text-spanner {
+    margin-top:0.5rem;
+    margin-bottom:0.5rem;
+    font-weight:bold;
+    text-align: center;
+}
+
+.hl-concept {
+    color: #0099EE;
+    background-color: white;
+    font-size: 1.1rem;
+    font-weight:bold;
+    line-height:1.4rem;
+    padding: 0.8rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.hl-extract {
+    color: red;
+    background-color: #FFFF44;
+    font-size: 1.1rem;
+    font-weight:bold;
+    line-height:1.4rem;
+    padding: 0.8rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.hl-citations {
+    color: #555;
+    background-color: white;
+    font-size: 1rem;
+    font-weight:bold;
+    line-height:1.2rem;
+    padding: 0.5rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.hl-raisonnement {
+    color: #0099FF;
+    background-color: white;
+    font-size: 1rem;
+    font-weight:bold;
+    line-height:1.2rem;
+    padding: 0.5rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.doc-number {
+    padding-top:0.4rem;
+    font-weight:bold;
+}
