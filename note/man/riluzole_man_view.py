@@ -10,12 +10,12 @@ from streamlit.components.v1 import html
 
 proj = "riluzole"
 filename = f"{proj}_man"
-title = f"{filename.upper()}"
+title = f"{proj}_pemphigoïde".upper()
 data_input = "input"
 data_output = "output"
 text = "doc_texte"
 sep = "|"
-empty = " "
+empty = "<NA>"
 style = "config/streamlit.css"
 
 names = dict(
@@ -127,28 +127,6 @@ def save() :
 
 ### DOC ------------------------------------------------------------------------
 
-a, b = st.columns([1, 2])
-
-with a :
-    st.write(
-        f"""
-        **ID DOC** : {i("id_entrepot")}\\
-        **ID PAT** : {i("id_pat")} -- **IPP** : {i("id_ipp")}\\
-        **ID SEJ** : {i("id_sej")} -- **IEP** : {i("id_iep")}\\
-        **AGE** : {i("pat_age")} -- **SEXE** : {i("pat_sexe")}
-        """
-    )
-
-with b :
-    st.write(
-        f"""
-        **DATE ENTRÉE** : {i("sej_date_entree")}\\
-        **DATE SORTIE** : {i("sej_date_sortie")}\\
-        **UF** : {i("doc_uf_code")} - {i("doc_uf_libelle")}\\
-        **TITRE** : {i("doc_titre")}
-        """
-    )
-
 html(
     html = list(data[text])[ss.doc_index],
     height = 800,
@@ -181,29 +159,9 @@ with d :
 
 st.sidebar.divider()
 
-### SIDEBAR > BODY -------------------------------------------------------------
-
-def set_columns(spec) :
-    return st.sidebar.columns(spec, vertical_alignment = "top")
-
-a, b = set_columns([1, 1])
-
-with a :
-    set_radio("retenu")
-with b :
-    set_comment("comment")
-
-st.sidebar.button(
-    label = "**ENREGISTRER ET PASSER AU SUIVANT**",
-    use_container_width = True,
-    on_click = save,
-)
-
-st.sidebar.divider()
-
 ### SIDEBAR > FOOTER -----------------------------------------------------------
 
-hl_vars = dict(CONCEPTS = "concept", TEXTE = "extract")
+hl_vars = dict(TEXTE = "extract")
 
 for item, value in hl_vars.items() :
     st.sidebar.html(
@@ -212,3 +170,22 @@ for item, value in hl_vars.items() :
         <p class='hl-{value}'>{i(value)}</p>
         """
     )
+
+st.sidebar.divider()
+
+st.sidebar.write(
+    f"""
+    \\
+    **IPP** : {i("id_ipp")}
+
+    **SEXE** : {i("pat_sexe")}\\
+    **AGE** : {i("pat_age")}\\
+    **DATE DE NAISSANCE** : {i("pat_date_nais")}
+
+    **DATE ENTRÉE** : {i("sej_date_entree")}\\
+    **DATE SORTIE** : {i("sej_date_sortie")}
+
+    **UF DOC** : {i("doc_uf_code")} - {i("doc_uf_libelle")}\\
+    **TITRE DOC** : {i("doc_titre")}
+    """
+)

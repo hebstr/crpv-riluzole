@@ -1,6 +1,6 @@
 .stAppHeader {
     height: 0;
-} 
+}
 
 div[data-testid="stDecoration"] {
     visibility: hidden;
@@ -11,7 +11,7 @@ div[data-testid="stDecoration"] {
 }
 
 .stMainBlockContainer {
-    padding: 0rem 3rem 0rem 3rem;
+    padding: 3rem 3rem 0 3rem;
 }
 
 .stHeading h1 {

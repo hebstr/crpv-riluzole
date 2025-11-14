@@ -1,8 +1,10 @@
 ### INPUT ----------------------------------------------------------------------
 
 df_man_input <-
-read_delim(glue("data/extract/{proj}_extract.csv")) |>
-  mutate(across(where(is.character), ~ ifelse(. == "", " ", .)))
+read_delim(
+  file = glue("data/extract/{proj}_extract.csv"),
+  col_types = set_coltypes(),
+)
 
 df_man_input |>
   write_delim(
