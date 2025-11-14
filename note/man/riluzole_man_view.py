@@ -2,9 +2,10 @@ import os
 import pandas as pd
 import streamlit as st
 from streamlit.components.v1 import html
-# from function import check_password
+from function import check_password
 
-# if not check_password("secrets_crpv.toml") : st.stop()
+if not check_password("note/man/mdp.toml") :
+    st.stop()
 
 ### INPUT ----------------------------------------------------------------------
 
@@ -140,9 +141,11 @@ st.sidebar.title(title)
 a, b, c, d, e = st.sidebar.columns([0.6, 1, 1.7, 1, 0.6])
 
 with b :
+
     st.html(n_doc(str = "Document", align = "right"))
 
 with c :
+
     st.number_input(
         label = "Document",
         label_visibility = "collapsed",
@@ -155,6 +158,7 @@ with c :
     )
 
 with d :
+
     st.html(n_doc(str = f"sur {n_max}", align = "left"))
 
 st.sidebar.divider()
@@ -164,6 +168,7 @@ st.sidebar.divider()
 hl_vars = dict(TEXTE = "extract")
 
 for item, value in hl_vars.items() :
+
     st.sidebar.html(
         f"""
         <p class='text-spanner'>{item}</p>

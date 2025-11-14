@@ -26,7 +26,7 @@ iframe {
 }
 
 .stSidebar {
-    width: 35rem !important;
+    width: 30rem !important;
 }
 
 div[data-testid="stSidebarHeader"] {

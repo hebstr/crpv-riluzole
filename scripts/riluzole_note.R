@@ -4,7 +4,9 @@ df_man_input <-
 read_delim(
   file = glue("data/extract/{proj}_extract.csv"),
   col_types = set_coltypes(),
-)
+) |>
+  arrange(id_pat, sej_date_entree) |>
+  mutate(n = row_number())
 
 df_man_input |>
   write_delim(
