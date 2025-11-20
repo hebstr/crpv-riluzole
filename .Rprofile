@@ -1,6 +1,16 @@
+source("renv/activate.R")
+
 dyn.load(system("find /usr/lib -name libjvm.so", intern = TRUE)[1])
 
-library(tidyverse)
+# install.packages("pak")
+# pak::pkg_install("git::https://codeberg.org/hebstr/edstr", dependencies = TRUE)
+# pak::pkg_install("git::https://codeberg.org/hebstr/hebstr", dependencies = TRUE)
+
+# si renv déjà initié
+# renv::install("git::https://codeberg.org/hebstr/edstr.git", dependencies = TRUE)
+# renv::install("git::https://codeberg.org/hebstr/hebstr.git", dependencies = TRUE)
+
+library(tidyverse) |> suppressPackageStartupMessages()
 library(glue)
 library(edstr)
 library(openxlsx2)
