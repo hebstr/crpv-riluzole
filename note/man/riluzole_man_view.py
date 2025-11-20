@@ -2,10 +2,10 @@ import os
 import pandas as pd
 import streamlit as st
 from streamlit.components.v1 import html
-from function import check_password
+# from function import check_password
 
-if not check_password("note/man/mdp.toml") :
-    st.stop()
+# if not check_password("note/man/mdp.toml") :
+#     st.stop()
 
 ### INPUT ----------------------------------------------------------------------
 
